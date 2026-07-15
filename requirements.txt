@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+feedparser
+selenium
+webdriver-manager
+datasets
+duckduckgo-search
